@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog App</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Create Post Form -->
+        <div class="form-container">
+            <h2>Create a New Blog Post</h2>
+            <form id="blogForm">
+                <label for="title">Blog Title:</label>
+                <input type="text" id="title" required>
+                
+                <label for="author">Blog Author:</label>
+                <input type="text" id="author" required>
+                
+                <label for="content">Blog Content:</label>
+                <textarea id="content" required></textarea>
+                
+                <button type="submit">Submit</button>
+            </form>
+            <p id="successMessage" style="color: green;"></p>
+        </div>
+        
+        <!-- Blog Display -->
+        <div class="blog-display">
+            <div id="postsContainer"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

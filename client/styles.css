@@ -1,0 +1,156 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+}
+
+.form-container {
+    width: 300px;
+    background-color: #007bff;
+    padding: 20px;
+    color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Added shadow for depth */
+}
+
+.form-container h2 {
+    margin-top: 0;
+}
+
+.form-container label {
+    display: block;
+    margin: 10px 0 5px;
+}
+
+.form-container input, .form-container textarea {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    border-radius: 4px; /* Rounded inputs */
+    border: 1px solid #ccc;
+}
+
+.form-container button {
+    width: 100%;
+    padding: 10px;
+    background-color: #fd7e14;
+    border: none;
+    color: white;
+    cursor: pointer;
+    margin-top: 10px;
+    border-radius: 4px; /* Rounded button */
+    transition: background-color 0.3s; /* Smooth hover */
+}
+
+.form-container button:hover {
+    background-color: #e96a00;
+}
+
+.blog-display {
+    flex: 1;
+    background-color: #343a40;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Added shadow */
+}
+
+.post {
+    margin-bottom: 20px;
+    border-bottom: 1px solid #495057;
+    padding-bottom: 10px;
+}
+
+.post-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    background-color: #212529;
+    padding: 10px;
+    border-radius: 4px;
+    transition: background-color 0.3s; /* Smooth hover */
+}
+
+.post-header:hover {
+    background-color: #2c3034;
+}
+
+.post-header h3 {
+    margin: 0;
+    flex: 1;
+}
+
+.toggle {
+    font-size: 1.2em;
+    font-weight: bold;
+    cursor: pointer;
+    color: #fff;
+}
+
+.post-content {
+    padding: 10px;
+    transition: max-height 0.3s ease; /* Smooth expand/collapse */
+    overflow: hidden;
+}
+
+.post-content.hidden {
+    max-height: 0;
+    padding: 0;
+}
+
+.post p {
+    margin: 5px 0;
+}
+
+.comments {
+    margin-top: 10px;
+}
+
+.comment {
+    background-color: #495057;
+    padding: 8px;
+    margin: 5px 0;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.comment-delete {
+    color: red;
+    cursor: pointer;
+    text-decoration: underline;
+    font-size: 0.9em;
+}
+
+.comment-form {
+    display: flex;
+}
+
+.comment-form input {
+    flex: 1;
+    padding: 5px;
+    border-radius: 4px 0 0 4px;
+    border: 1px solid #ccc;
+}
+
+.comment-form button {
+    padding: 5px 10px;
+    background-color: #28a745;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 0 4px 4px 0;
+    transition: background-color 0.3s;
+}
+
+.comment-form button:hover {
+    background-color: #218838;
+}
